@@ -2683,5 +2683,12 @@
     "kind": "short",
     "category": "Astronomie",
     "title": "Ganymed ist größer als der Planet Merkur"
+  },
+  {
+    "date": "2026-12-11 18:21",
+    "ts_utc": "2026-12-11T18:21:02.644184+00:00",
+    "kind": "short",
+    "category": "Astronomie",
+    "title": "Venus ist heißer als Merkur"
   }
 ]
