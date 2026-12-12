@@ -922,5 +922,12 @@
     "kind": "short",
     "category": "Finance",
     "title": "$1,000 in eBay stock vs Cash: 1998–2026"
+  },
+  {
+    "date": "2026-12-12 23:38",
+    "ts_utc": "2026-12-12T23:38:47.960926+00:00",
+    "kind": "short",
+    "category": "Finance",
+    "title": "$53.0 million in Solana vs Transfer fee: 2020–2026"
   }
 ]
