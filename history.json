@@ -2795,5 +2795,12 @@
     "kind": "short",
     "category": "Astronomie",
     "title": "Im Januar ist die Erde der Sonne am nächsten"
+  },
+  {
+    "date": "2026-12-17 19:27",
+    "ts_utc": "2026-12-17T19:27:56.152836+00:00",
+    "kind": "short",
+    "category": "Wissenschaft",
+    "title": "Der Klettverschluss kommt von einer Klette"
   }
 ]
