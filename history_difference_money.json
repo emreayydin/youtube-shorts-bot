@@ -1020,5 +1020,12 @@
     "kind": "short",
     "category": "Finance",
     "title": "$100 in Netflix stock vs DVDs: 2012–2026"
+  },
+  {
+    "date": "2026-12-19 18:02",
+    "ts_utc": "2026-12-19T18:02:00.076760+00:00",
+    "kind": "short",
+    "category": "Finance",
+    "title": "$40,000 in GM stock vs Silverado: 2016–2026"
   }
 ]
