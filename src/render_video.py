@@ -311,7 +311,11 @@ def render_video(fact: dict, audio_path: str, output_path: str,
 
     # ----- background: AI images (preferred) -> Pexels montage -> gradient -----
     ai_bg = None
-    if fact.get("motion_graphic") == "orbital-visibility":
+    if fact.get("moon_diagram") in ("Phobos", "Triton", "Hyperion"):
+        from fact_motion import render_orbital_visibility
+        ai_bg = render_orbital_visibility(total, str(work / "moon.mp4"), _find_font,
+                                          moon=fact["moon_diagram"])
+    elif fact.get("motion_graphic") == "orbital-visibility":
         from fact_motion import render_orbital_visibility
         ai_bg = render_orbital_visibility(total, str(work / "original-motion.mp4"), _find_font)
     elif ai_images and any(ai_images):

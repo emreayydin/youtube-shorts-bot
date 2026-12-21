@@ -473,7 +473,7 @@ MONAT = [
 ]
 
 # Redaktionell geprüft am 21.12.2026
-MONAT.extend([
+_MONDE = [
     F("Astronomie", "Dieser Marsmond könnte zum Ring werden",
       "Mars könnte aus einem seiner Monde einen Ring machen.",
       "Schau dir Phobos an. Der größere der beiden Marsmonde fliegt dreimal am Tag um den Planeten. Und mit jedem Jahrhundert kommt er dem Mars etwa einen Meter achtzig näher. Klingt nach wenig. Aber wenn das so weitergeht, könnte Phobos in rund fünfzig Millionen Jahren auf den Mars stürzen. Oder er zerbricht vorher. Dann könnten seine Trümmer als Ring um den Mars kreisen.",
@@ -495,4 +495,6 @@ MONAT.extend([
       ["Saturn", "Hyperion", "Titan", "Mond", "Astronomie"],
       ["NASA: Hyperion https://science.nasa.gov/saturn/moons/hyperion/"],
       ["Cassini view of irregular Hyperion", "deep honeycomb craters on Hyperion", "Saturn and its thin rings from afar", "small rocky Hyperion and distant orange Titan"]),
-])
+]
+for _fact, _moon in zip(_MONDE, ("Phobos", "Triton", "Hyperion")):
+    MONAT.append(dict(_fact, moon_diagram=_moon))
