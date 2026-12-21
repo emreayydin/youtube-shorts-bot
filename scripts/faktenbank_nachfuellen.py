@@ -30,7 +30,7 @@ from generate_content import CATEGORY_WEIGHTS  # noqa: E402
 NEU_DATEI = WURZEL / "src" / "faktenbank_neu.py"
 ZIEL = int(os.environ.get("FAKTEN_ZIEL", "45"))
 PRO_LAUF = int(os.environ.get("PRO_LAUF", "10"))
-PRO_AUFRUF = 6
+PRO_AUFRUF = 2
 MAX_RUNDEN = 12
 
 AUFTRAG = """Du schreibst Fakten fuer den deutschen YouTube-Shorts-Kanal "Faktastisch".
@@ -117,7 +117,7 @@ def main():
         kategorie = random.choices(namen, weights=[CATEGORY_WEIGHTS[n] for n in namen])[0]
         print(f"Runde {runde + 1}: {kategorie}")
         vorschlaege = g.erzeugen(AUFTRAG.format(
-            anzahl=PRO_AUFRUF, kategorie=kategorie,
+            anzahl=min(PRO_AUFRUF, fehlend - len(neu)), kategorie=kategorie,
             schon="\n".join(f"- {t}" for t in schon[-150:])))
         for f in vorschlaege:
             if len(neu) >= fehlend:

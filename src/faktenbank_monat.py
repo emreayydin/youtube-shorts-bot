@@ -471,3 +471,28 @@ MONAT = [
       ["Encyclopaedia Britannica: Ray Tomlinson"],
       ["glowing @ symbol on a dark background", "1970s computer terminal with green text", "old mainframe computers in a lab", "envelope icon made of light"]),
 ]
+
+# Redaktionell geprüft am 21.12.2026
+MONAT.extend([
+    F("Astronomie", "Dieser Marsmond könnte zum Ring werden",
+      "Mars könnte aus einem seiner Monde einen Ring machen.",
+      "Schau dir Phobos an. Der größere der beiden Marsmonde fliegt dreimal am Tag um den Planeten. Und mit jedem Jahrhundert kommt er dem Mars etwa einen Meter achtzig näher. Klingt nach wenig. Aber wenn das so weitergeht, könnte Phobos in rund fünfzig Millionen Jahren auf den Mars stürzen. Oder er zerbricht vorher. Dann könnten seine Trümmer als Ring um den Mars kreisen.",
+      "Was würdest du lieber sehen, den Mond oder den Ring?",
+      ["Phobos", "Mars", "Mond", "Astronomie", "Weltraum"],
+      ["NASA: Phobos https://science.nasa.gov/mars/moons/phobos/"],
+      ["rocky Phobos beside red Mars", "close view of Stickney crater", "small irregular moon above Martian horizon", "hypothetical thin debris ring around Mars"]),
+    F("Astronomie", "Neptuns großer Mond fliegt gegen den Strom",
+      "Bei Triton musst du auf die Richtung achten.",
+      "Stell dir vor, du schaust von oben auf Neptun. Du siehst, wie sich der Planet dreht. Und jetzt verfolgst du seinen Mond Triton. Der fliegt genau andersherum um Neptun. So eine Bahn heißt rückläufig. Unter den großen Monden unseres Sonnensystems ist Triton damit allein. Forscher vermuten, dass er ursprünglich aus dem Kuipergürtel stammt und Neptun ihn mit seiner Schwerkraft eingefangen hat.",
+      "Wie würdest du so eine Bahn mit zwei Bällen zeigen?",
+      ["Triton", "Neptun", "Mond", "Umlaufbahn", "Astronomie"],
+      ["NASA: Triton https://science.nasa.gov/neptune/moons/triton/"],
+      ["pale icy Triton against distant blue Neptune", "blue Neptune polar view", "Voyager view of Triton nitrogen frost", "icy small bodies far beyond Neptune"]),
+    F("Astronomie", "Dieser Saturnmond taumelt durchs All",
+      "Versuch mal, bei diesem Mond oben und unten zu finden.",
+      "Das hier ist Hyperion. Der Saturnmond sieht aus wie eine Kartoffel voller tiefer Krater. Und er taumelt. Seine Drehung ist so chaotisch, dass sich seine Ausrichtung kaum vorhersagen lässt. Dabei spielt ein anderer Mond eine große Rolle. Titan ist viel größer als Hyperion. Wenn die beiden aneinander vorbeiziehen, beeinflussen sie sich gegenseitig. Für den kleinen Hyperion macht das viel mehr aus als für Titan.",
+      "Woran erinnert dich die Form von Hyperion?",
+      ["Saturn", "Hyperion", "Titan", "Mond", "Astronomie"],
+      ["NASA: Hyperion https://science.nasa.gov/saturn/moons/hyperion/"],
+      ["Cassini view of irregular Hyperion", "deep honeycomb craters on Hyperion", "Saturn and its thin rings from afar", "small rocky Hyperion and distant orange Titan"]),
+])
