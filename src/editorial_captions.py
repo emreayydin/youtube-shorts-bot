@@ -11,7 +11,7 @@ def caption_events(words, total, max_words=4, max_chars=28):
     """Stable phrase windows, split at punctuation and long German words."""
     groups, current = [], []
     for word in words:
-        if current and (len(current) >= max_words or
+        if current and (word["start"] - current[-1].get("end",word["start"]) > .32 or len(current) >= max_words or
                         len(" ".join(w["text"] for w in current + [word])) > max_chars):
             groups.append(current)
             current = []
@@ -57,13 +57,22 @@ def editorial_frame(fact, event, path, font, wrap, width=1080, height=1920):
     # Allocate every token's box in advance, so highlighting never reflows it.
     tokens = [w["text"] for w in event["words"]]
     size = 96
-    while size > 56 and any(draw.textlength(t, font=font(size)) > 820 for t in tokens):
+    def passt(sz):
+        face=font(sz)
+        used=0; lines=1
+        for t in tokens:
+            w=draw.textlength(t,font=face)
+            if w>820:return False
+            if used and used+26+w>820:lines+=1;used=0
+            used+=w+(26 if used else 0)
+        return lines<=2
+    while size > 26 and not passt(size):
         size -= 2
     face, gap = font(size), 26
     rows, row, used = [], [], 0
     for index, token in enumerate(tokens):
         token_width = draw.textlength(token, font=face)
-        if row and used + gap + token_width > 850:
+        if row and used + gap + token_width > 820:
             rows.append(row)
             row, used = [], 0
         row.append((index, token, token_width))
@@ -72,10 +81,15 @@ def editorial_frame(fact, event, path, font, wrap, width=1080, height=1920):
         rows.append(row)
 
     block_h = len(rows) * (size + 26)
-    top = 1020 - block_h / 2
+    top = 1060 - block_h / 2
     draw.rounded_rectangle((58, top - 40, 970, top + block_h + 28), radius=28,
                            fill=(4, 13, 27, 218))
     draw.rounded_rectangle((58, top - 40, 66, top + block_h + 28), radius=4, fill=accent)
+    # Kurze Lesespur pro Wortgruppe, unabhängig vom Fortschritt des ganzen Clips.
+    for i in range(len(tokens)):
+        x=514+(i-(len(tokens)-1)/2)*47
+        draw.rounded_rectangle((x-18,top+block_h+48,x+18,top+block_h+55),radius=3,
+                               fill=accent if i<=event["active"] else (76,92,114))
     for ri, row in enumerate(rows):
         row_w = sum(v[2] for v in row) + gap * (len(row) - 1)
         x, y = (1028 - row_w) / 2, top + ri * (size + 26)

@@ -286,7 +286,7 @@ def _draw_time_axis(draw: ImageDraw.ImageDraw, series: list[dict], progress: flo
     current_index = min(len(series) - 1, max(0, int(current_position)))
     current_year = str(series[current_index].get("date", ""))[:4]
     visible_denominator = max(1.0, current_position)
-    cursor_x = plot_right if current_position > 0 else left
+    cursor_x = left + (plot_right-left)*min(1.0,current_position)
     draw.line((cursor_x, bottom - 14, cursor_x, bottom + 17), fill=BLUE, width=4)
 
     visible_years = [
@@ -342,7 +342,7 @@ def _frame(fact: dict, progress: float) -> Image.Image:
             bold=True,
         )
     else:
-        y = _center_segments(draw, y, [("If Someone invested ", BLACK, False), (_money(initial, language), GREEN, True)], headline_size)
+        y = _center_segments(draw, y, [("If someone invested ", BLACK, False), (_money(initial, language), GREEN, True)], headline_size)
         y = _center_segments(draw, y + 4, [("in ", BLACK, False), (comparison["assetLabel"], BLUE, True), (" instead of", BLACK, False)], headline_size)
         _center_segments(draw, y + 4, [("", BLACK, False), (comparison.get("alternativePhrase", "keeping cash"), BLACK, True)], headline_size)
 
@@ -362,7 +362,7 @@ def _frame(fact: dict, progress: float) -> Image.Image:
 
     left, right = 160, 960
     plot_right = right - 210
-    top, bottom = 720, 1588
+    top, bottom = 705, 1410
     chart_height = bottom - top
 
     # Grid and axes.
@@ -411,11 +411,15 @@ def _frame(fact: dict, progress: float) -> Image.Image:
     draw.line(line, fill=BLUE, width=10, joint="curve")
     end_x, end_y = line[-1]
     draw.ellipse((end_x - 9, end_y - 9, end_x + 9, end_y + 9), fill=BLUE)
+    # Anchor the live value to the actual curve, including its first segment.
+    radius = 14 + 2 * math.sin(progress * math.tau * 6)
+    draw.ellipse((end_x-radius, end_y-radius, end_x+radius, end_y+radius), outline=BLUE, width=3)
+    draw.ellipse((end_x-5,end_y-5,end_x+5,end_y+5), fill=WHITE)
     label_value = current_value
     # Right-align the blue endpoint label just left of the green reference
     # badge. This keeps both values legible when the two lines finish close
     # together, which is common in purchase-vs-investment comparisons.
-    label_x = plot_right - 18
+    label_x = min(plot_right - 18, max(left + 280, end_x - 18))
     label_y = max(top + 14, end_y - 100)
     chart_label = comparison.get("chartLabel", comparison["assetLabel"])
     draw.text(
@@ -432,16 +436,16 @@ def _frame(fact: dict, progress: float) -> Image.Image:
     start_year, end_year = _draw_time_axis(draw, full_series, progress, left, right, bottom, plot_right=plot_right)
 
     source = comparison.get("asOf", "")[:10]
-    footer_source_y = 1668
+    footer_source_y = 1484
     if german:
         draw.text((52, footer_source_y), f"Historischer Vergleich • {start_year}–{end_year} • Daten bis {source}", font=_font(24), fill=MUTED)
     else:
         draw.text((52, footer_source_y), f"Historical comparison • {start_year}–{end_year} • data through {source}", font=_font(24), fill=MUTED)
     reference_note = comparison.get("referenceNote", "")
     if reference_note:
-        disclaimer_y = _draw_wrapped_text(draw, 52, 1706, reference_note, 20, MUTED) + 4
+        disclaimer_y = _draw_wrapped_text(draw, 52, 1520, reference_note, 20, MUTED) + 4
     else:
-        disclaimer_y = 1706
+        disclaimer_y = 1520
     disclaimer = (
         "Bildungsinhalt — keine Finanzberatung. Vergangene Wertentwicklung ist keine Garantie."
         if german
@@ -449,7 +453,7 @@ def _frame(fact: dict, progress: float) -> Image.Image:
     )
     draw.text((52, disclaimer_y), disclaimer, font=_font(22), fill=MUTED)
     brand_label = str(fact.get("brand_label") or "THE DIFFERENCE MONEY")
-    draw.text((52, 1808), brand_label, font=_font(30, bold=True), fill=BLUE)
+    draw.text((52, max(1625, disclaimer_y+44)), brand_label, font=_font(30, bold=True), fill=BLUE)
     return image
 
 
