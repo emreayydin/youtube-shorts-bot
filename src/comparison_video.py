@@ -81,8 +81,13 @@ def _money(value: float, language: str = "en") -> str:
 
 def _center_segments(draw: ImageDraw.ImageDraw, y: int, segments: list[tuple[str, tuple[int, int, int], bool]], size: int) -> int:
     """Draw one centered line made of differently coloured text segments."""
-    fonts = [_font(size, bold) for _, _, bold in segments]
-    widths = [draw.textlength(text, font=font) for (text, _, _), font in zip(segments, fonts)]
+    # Use actual runner font metrics. Reserve 6% at each edge.
+    while True:
+        fonts = [_font(size, bold) for _, _, bold in segments]
+        widths = [draw.textlength(text, font=font) for (text, _, _), font in zip(segments, fonts)]
+        if sum(widths) <= VIDEO_WIDTH * .88 or size <= 12:
+            break
+        size = max(12, min(size - 1, int(size * VIDEO_WIDTH * .88 / sum(widths))))
     x = (VIDEO_WIDTH - sum(widths)) / 2
     for (text, colour, _), font, width in zip(segments, fonts, widths):
         draw.text((x, y), text, font=font, fill=colour)
@@ -328,8 +333,8 @@ def _frame(fact: dict, progress: float) -> Image.Image:
     draw = ImageDraw.Draw(image)
 
     # Headline: same visual grammar as the reference, with original copy.
-    y = 74
-    headline_size = 58 if german else 72
+    y = 108
+    headline_size = 54 if german else 62
     if german:
         y = _center_segments(draw, y, [("Wenn du ", BLACK, False), (_money(initial, language), GREEN, True)], headline_size)
         y = _center_segments(draw, y + 4, [("in ", BLACK, False), (comparison["assetLabel"], BLUE, True)], headline_size)
