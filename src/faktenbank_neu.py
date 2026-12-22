@@ -253,4 +253,20 @@ NEU = [{'category': 'Astronomie',
   'image_prompts': ['A shoebill stork standing in a papyrus swamp, no text',
                     "Close up of a shoebill stork's large beak, no text",
                     'A shoebill stork hunting for fish in shallow water, no text',
-                    'Blue-grey feathers of a shoebill stork, no text']}]
+                    'Blue-grey feathers of a shoebill stork, no text']},
+ {'category': 'Natur',
+  'title': 'Das Erdferkel und seine Besonderheiten',
+  'hook': 'Ein Tier, das eine eigene Ordnung der Säugetiere bildet.',
+  'body': 'Das Erdferkel gehört zur Ordnung der Röhrenzähner. Diese Ordnung beinhaltet nur diese '
+          'eine Art. Das Tier lebt in subsaharischen Gebieten Afrikas. Es ist nachtaktiv und lebt '
+          'einzelgängerisch. Mit seiner röhrenförmigen Schnauze sucht es Insekten wie Ameisen oder '
+          'Termiten im Boden. Der Körper ist kräftig mit einem aufgewölbten Rücken. Es wiegt '
+          'zwischen 40 und 65 Kilogramm. Die Ohren sind lang und beweglich. Da es oft im Erdreich '
+          'gräbt, ist die Lebensweise nur ungenügend untersucht.',
+  'cta': 'Wusstest du, dass diese Ordnung nur eine einzige Art umfasst?',
+  'tags': ['Erdferkel', 'Säugetiere', 'Afrika', 'Biologie', 'Röhrenzähner'],
+  'sources': ['Wikipedia · Erdferkel'],
+  'image_prompts': ['An aardvark with a long snout digging in the African soil, no text',
+                    "Close up of an aardvark's large movable ears, no text",
+                    'A aardvark walking through a savanna landscape at night, no text',
+                    'Detailed view of aardvark claws used for digging, no text']}]
