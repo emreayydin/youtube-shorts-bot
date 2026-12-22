@@ -269,4 +269,22 @@ NEU = [{'category': 'Astronomie',
   'image_prompts': ['An aardvark with a long snout digging in the African soil, no text',
                     "Close up of an aardvark's large movable ears, no text",
                     'A aardvark walking through a savanna landscape at night, no text',
-                    'Detailed view of aardvark claws used for digging, no text']}]
+                    'Detailed view of aardvark claws used for digging, no text']},
+ {'category': 'Natur',
+  'title': 'Das Leben der Ameisenigel',
+  'hook': 'Sie legen Eier, statt lebende Junge zu gebären.',
+  'body': 'Ameisenigel gehören zu den Kloakentieren. Sie legen Eier. Es gibt zwei Gattungen: '
+          'Kurzschnabeligel und Langschnabeligel. Die Tiere haben Stacheln auf dem Rücken. Diese '
+          'Stacheln sind bis zu 6 Zentimeter lang. Ihre Körpertemperatur liegt bei 31 bis 33 Grad '
+          'Celsius. Das ist niedriger als bei den meisten Säugern. Die Schnauze ist röhrenförmig. '
+          'Sie besitzen keine Zähne. Stattdessen nutzen sie Hornplatten im Mund. In der Schnauze '
+          'helfen Elektrorezeptoren dabei, Beutetiere zu finden. So lokalisieren sie Bewegungen im '
+          'Boden.',
+  'cta': 'Welches Merkmal der Ameisenigel findest du am kuriosesten?',
+  'tags': ['Ameisenigel', 'Kloakentiere', 'Australien', 'Biologie', 'Säugetiere'],
+  'sources': ['Wikipedia · Ameisenigel'],
+  'image_prompts': ['A close-up photo of an echidna with yellow and black spines, no text',
+                    'An echidna using its long tubular snout to forage in the soil, no text',
+                    'A diagram showing the difference between short-beaked and long-beaked '
+                    'echidnas, no text',
+                    'An echidna in its natural Australian habitat, no text']}]
