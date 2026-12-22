@@ -103,20 +103,4 @@ NEU = [{'category': 'Astronomie',
                     'Royal wooden yacht sinking in the harbor under a cloudy sky in late 19th '
                     'century, no text',
                     'British colonial officers standing on deck looking through binoculars at the '
-                    'coast, historical reenactment style, no text']},
- {'category': 'Astronomie',
-  'title': 'Ein Jahr auf der Venus dauert weniger als ein Tag',
-  'hook': 'Dieser Planet ist extrem langsam in seiner Drehung.',
-  'body': 'Die Venus ist ein sehr ungewöhnlicher Planet in unserem Sonnensystem. Sie dreht sich '
-          'extrem langsam um ihre eigene Achse. Eine einzige Rotation der Venus dauert etwa 243 '
-          'Erdtage. Gleichzeitig braucht sie für einen Umlauf um die Sonne nur etwa 225 Erdtage. '
-          'Das bedeutet: Ein Tag auf der Venus ist tatsächlich länger als ein ganzes Venusjahr. '
-          'Zudem dreht sich die Venus in eine Richtung, die entgegengesetzt zu den meisten anderen '
-          'Planeten ist.',
-  'cta': 'Wusstest du, dass Planeten so unterschiedlich rotieren?',
-  'tags': ['Astronomie', 'Venus', 'Weltraum', 'Sonnensystem', 'Wissenschaft'],
-  'sources': ['Wikipedia · Venus (Planet', 'Wikipedia · Venus (planet)'],
-  'image_prompts': ['A cinematic view of the planet Venus with thick yellowish clouds, no text',
-                    'Comparison of Earth and Venus in space, side by side, no text',
-                    'A glowing sun orbiting the planet Venus, no text',
-                    'A stylized animation of a planet rotating very slowly, no text']}]
+                    'coast, historical reenactment style, no text']}]

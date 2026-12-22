@@ -67,11 +67,27 @@ def frische(alle):
     return [f for f in alle if f["title"].lower() not in gepostet]
 
 
+def gleicher_kern(titel, bekannt):
+    import re
+    def kern(t):
+        return set(re.findall(r"[a-zäöüß]{3,}", t.lower())) - set(
+            "der die das ein eine auf für mit von aus dem den sich sind als ihr sein ist und wie "
+            "bei zum zur kann auch als hat war länger weniger mehr kürzer".split())
+    neu = kern(titel)
+    if len(neu) < 3:
+        return False
+    for alt in bekannt:
+        andere = kern(alt)
+        if len(neu & andere) >= 3 and len(neu & andere) / len(neu | andere) >= .7:
+            return True
+    return False
+
+
 def gueltig(f, bekannt):
     pflicht = ("title", "hook", "body", "cta", "tags", "sources", "image_prompts", "category")
     if any(not f.get(k) for k in pflicht):
         return "Feld fehlt"
-    if f["title"].lower() in bekannt:
+    if f["title"].lower() in bekannt or gleicher_kern(f["title"], bekannt):
         return "Titel schon bekannt"
     if len(f["title"]) > 70:
         return "Titel zu lang"
