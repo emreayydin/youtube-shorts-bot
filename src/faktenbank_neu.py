@@ -134,4 +134,38 @@ NEU = [{'category': 'Astronomie',
   'image_prompts': ['A narwhal swimming in the Arctic ocean near ice floes, no text',
                     "Close up of a narwhal's spiral tusk underwater, no text",
                     'A narwhal showing its dark back and spotted sides, no text',
-                    'An illustration of narwhal anatomy showing the blubber layer, no text']}]
+                    'An illustration of narwhal anatomy showing the blubber layer, no text']},
+ {'category': 'Natur',
+  'title': 'Das Leben des Nacktmulls',
+  'hook': 'Ein Nagetier mit ungewöhnlichen Fähigkeiten.',
+  'body': 'Der Nacktmull lebt in unterirdischen Bauten in Ostafrika. Er gehört zur Ordnung der '
+          'Nagetiere. Diese Tiere leben in eusozialen Kolonien. Ihr Körper ist fünf bis fünfzehn '
+          'Zentimeter lang und wiegt 30 bis 50 Gramm. Die Haut ist braun-rosa und faltig. Das '
+          'hilft bei der Bewegung in engen Gängen. Mit großen Nagezähnen graben sie im Boden. Die '
+          'Kaumuskulatur macht etwa 25 Prozent der Gesamtmuskelmasse aus. Um Sauerstoff zu sparen, '
+          'haben sie eine niedrige Stoffwechselrate und ein spezielles Hämoglobin.',
+  'cta': 'Welches Merkmal des Nacktmulls hat dich überrascht?',
+  'tags': ['Nacktmull', 'Nagetiere', 'Ostafrika', 'Biologie', 'Eusozialität'],
+  'sources': ['Wikipedia · Nacktmull'],
+  'image_prompts': ['A naked mole rat in a dark underground tunnel, no text',
+                    'Close up of naked mole rat teeth and snout, no text',
+                    'A colony of naked mole rats huddling together in a nest, no text',
+                    'A naked mole rat digging through dry earth, no text']},
+ {'category': 'Natur',
+  'title': 'Das Geheimnis des Axolotls',
+  'hook': 'Ein Tier, das niemals erwachsen wird.',
+  'body': 'Der Axolotl bleibt sein Leben lang eine Larve. Er durchläuft keine Metamorphose und '
+          'lebt rein aquatisch. Dieses Phänomen nennt man Neotenie. Er erreicht die '
+          'Geschlechtsreife, ohne seine äußere Gestalt zu verändern. Die Tiere stammen aus Mexiko, '
+          'aus den Seen Xochimilco und Chalco. Ihr Genom ist mit 32 Milliarden Basenpaaren zehnmal '
+          'so groß wie das menschliche. Ein besonderes Merkmal ist die Regeneration. Axolotl '
+          'können Gliedmaßen, Organe und sogar Teile des Gehirns oder Herzens vollständig '
+          'wiederherstellen.',
+  'cta': 'Hättest du gedacht, dass ihr Genom so groß ist?',
+  'tags': ['Axolotl', 'Amphibien', 'Biologie', 'Mexiko', 'Wissenschaft'],
+  'sources': ['Wikipedia · Axolotl'],
+  'image_prompts': ['A pink axolotl swimming in dark water with visible external gills, no text',
+                    'Close up of an axolotl head showing small lidless eyes and wide mouth, no '
+                    'text',
+                    'An axolotl in a natural lake environment with aquatic plants, no text',
+                    'Microscopic view of DNA strands representing a large genome, no text']}]
