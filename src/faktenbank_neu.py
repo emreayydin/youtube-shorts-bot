@@ -186,4 +186,21 @@ NEU = [{'category': 'Astronomie',
                     "Close up of an okapi's face showing its long blue tongue, forest background, "
                     'no text',
                     'A male okapi with small hair-covered horns on its head, side view, no text',
-                    'An okapi walking on a forest path, dappled sunlight through trees, no text']}]
+                    'An okapi walking on a forest path, dappled sunlight through trees, no text']},
+ {'category': 'Natur',
+  'title': 'Das Leben der Quokkas',
+  'hook': 'Diese Beuteltiere leben in Australien.',
+  'body': 'Das Quokka gehört zur Familie der Kängurus. Es hat eine Kopf-Rumpf-Länge von 48 bis 60 '
+          'cm und wiegt zwei bis fünf Kilogramm. Die Tiere sind nachtaktiv und schlafen tagsüber '
+          'in Pflanzendickichten. Auf Rottnest Island leben sie oft in Familiengruppen. Männchen '
+          'etablieren dort eine Rangordnung. Quokkas sind Pflanzenfresser und nutzen einen '
+          'mehrkammerigen Magen. Die Tragzeit beträgt 26 bis 28 Tage. Ein Jungtier verlässt den '
+          'Beutel nach etwa 175 bis 195 Tagen zum ersten Mal. Die Lebenserwartung liegt über zehn '
+          'Jahre.',
+  'cta': 'Kennst du die Rottnest Island?',
+  'tags': ['Quokka', 'Australien', 'Beuteltier', 'Känguru', 'Natur'],
+  'sources': ['Wikipedia · Quokka'],
+  'image_prompts': ['A small quokka with grey-brown fur in Australian bushland, no text',
+                    'A quokka eating green leaves near a shrub, no text',
+                    'A group of quokkas in dense undergrowth, no text',
+                    "A close-up of a quokka's face with small rounded ears, no text"]}]
