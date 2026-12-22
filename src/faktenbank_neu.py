@@ -103,4 +103,38 @@ NEU = [{'category': 'Astronomie',
                     'Royal wooden yacht sinking in the harbor under a cloudy sky in late 19th '
                     'century, no text',
                     'British colonial officers standing on deck looking through binoculars at the '
-                    'coast, historical reenactment style, no text']}]
+                    'coast, historical reenactment style, no text']},
+ {'category': 'Natur',
+  'title': 'Die Jagdtechnik des Schützenfisches',
+  'hook': 'Ein Fisch schießt seine Beute mit Wasserstrahlen ab.',
+  'body': 'Der Schützenfisch Toxotes jaculatrix lebt in tropischen Brackwassergebieten. Er nutzt '
+          'einen Wasserstrahl, um Insekten von Uferpflanzen herabzuschießen. Dabei stellt er sich '
+          'steil auf und bildet mit der Zunge ein Rohr. Durch das Zusammendrücken der Kiemendeckel '
+          'wird das Wasser aus dem Maul gepresst. Er passt die Wassermenge an die Größe des Ziels '
+          'an. Diese Technik hilft ihm, Beute auf Distanz zu sichern. Der Fisch wird etwa 20 cm '
+          'lang und kann bis zu zwölf Jahre alt werden.',
+  'cta': 'Hättest du gedacht, dass Fische so präzise schießen können?',
+  'tags': ['Schützenfisch', 'Meeresbiologie', 'Jagdtechnik', 'Tropische Fische', 'Naturwissen'],
+  'sources': ['Wikipedia · Schützenfisch'],
+  'image_prompts': ['An archerfish shooting a jet of water at an insect on a leaf, underwater '
+                    'view, no text',
+                    'Close up of an archerfish mouth near the water surface, realistic, no text',
+                    'Tropical mangrove estuary with shallow brackish water, no text',
+                    'An insect on a green plant stem above the water surface, no text']},
+ {'category': 'Natur',
+  'title': 'Das Geheimnis des Narwal-Stoßzahns',
+  'hook': 'Ein Zahn mit Millionen von Nervenenden.',
+  'body': 'Der Narwal gehört zur Familie der Gründelwale. Ein besonderes Merkmal ist der Stoßzahn '
+          'der Männchen. Dieser Eckzahn kann drei Meter lang und zehn Kilogramm schwer werden. Er '
+          'enthält etwa 10 Millionen Nervenenden. Damit erfassen die Tiere vermutlich '
+          'Wassertemperatur, Druck und Salzgehalt. Narwale leben im Arktischen Ozean nahe dem '
+          'Packeis. Sie besitzen eine zehn Zentimeter dicke Speckschicht. Beim Tauchen nutzen sie '
+          'Sauerstoff aus dem Blut und dem Muskelgewebe. Ihr Fleisch ist durch Myoglobin dunkel '
+          'gefärbt. Die Tiere werden etwa vierzig Jahre alt.',
+  'cta': 'Welches Merkmal des Narwals fasziniert dich am meisten?',
+  'tags': ['Narwal', 'Arktis', 'Zahnwale', 'Meeresbiologie', 'Ozean'],
+  'sources': ['Wikipedia · Narwal'],
+  'image_prompts': ['A narwhal swimming in the Arctic ocean near ice floes, no text',
+                    "Close up of a narwhal's spiral tusk underwater, no text",
+                    'A narwhal showing its dark back and spotted sides, no text',
+                    'An illustration of narwhal anatomy showing the blubber layer, no text']}]
