@@ -237,4 +237,20 @@ NEU = [{'category': 'Astronomie',
   'image_prompts': ['A kiwi bird walking on a forest floor with moss, no text',
                     "Close up of a kiwi bird's long curved beak, no text",
                     'A kiwi bird in a dark forest habitat at night, no text',
-                    'Brown feather-like plumage of a kiwi bird, no text']}]
+                    'Brown feather-like plumage of a kiwi bird, no text']},
+ {'category': 'Natur',
+  'title': 'Der Schuhschnabel und sein besonderer Schnabel',
+  'hook': 'Ein Vogel mit einem Schnabel wie ein Schuh.',
+  'body': 'Der Schuhschnabel lebt in afrikanischen Sümpfen. Er gehört zur Familie der '
+          'Balaenicipitidae. Sein Name kommt von der Form seines Schnabels. Dieser ist sehr tief '
+          'und breit. Ein Exemplar hatte eine Schnabellänge von 24,5 cm. Der Oberschnabel hat eine '
+          'hakenartige Spitze für die Beute. Der Vogel wird etwa 1,20 m hoch. Er ist ein '
+          'tagaktiver Einzelgänger. Er frisst vor allem Fische wie Lungenfische oder Tilapien. Um '
+          'das Gleichgewicht zu halten, stützt er sich beim Beutefang mit den Flügeln ab.',
+  'cta': 'Welchen Vogel kennst du noch aus den Sümpfen?',
+  'tags': ['Schuhschnabel', 'Vögel', 'Afrika', 'Sumpf', 'Tierwelt'],
+  'sources': ['Wikipedia · Schuhschnabel'],
+  'image_prompts': ['A shoebill stork standing in a papyrus swamp, no text',
+                    "Close up of a shoebill stork's large beak, no text",
+                    'A shoebill stork hunting for fish in shallow water, no text',
+                    'Blue-grey feathers of a shoebill stork, no text']}]
