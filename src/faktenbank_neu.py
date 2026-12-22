@@ -168,4 +168,22 @@ NEU = [{'category': 'Astronomie',
                     'Close up of an axolotl head showing small lidless eyes and wide mouth, no '
                     'text',
                     'An axolotl in a natural lake environment with aquatic plants, no text',
-                    'Microscopic view of DNA strands representing a large genome, no text']}]
+                    'Microscopic view of DNA strands representing a large genome, no text']},
+ {'category': 'Natur',
+  'title': 'Das Okapi und seine Verwandtschaft',
+  'hook': 'Ein Tier aus dem Regenwald mit einer besonderen Form.',
+  'body': 'Das Okapi lebt im Regenwald der Demokratischen Republik Kongo. Es gehört zur Familie '
+          'der Giraffenartigen. Trotz der Verwandtschaft mit der Giraffe sieht sein Körper eher '
+          'wie der eines typischen Huftiers aus. Die Färbung ist rotbraun, schwarz und weiß. Das '
+          'Tier hat einen langen Hals und eine lange Zunge. Mit der blauen Zunge kann es bis zu 25 '
+          'cm weit strecken. Damit reinigt es Augen oder die Nase. Es wurde erst im Jahr 1901 als '
+          'Großsäugetier beschrieben.',
+  'cta': 'Wusstest du, dass das Okapi mit Giraffen verwandt ist?',
+  'tags': ['Okapi', 'Regenwald', 'Kongo', 'Giraffenartige', 'Natur'],
+  'sources': ['Wikipedia · Okapi'],
+  'image_prompts': ['An okapi standing in the tropical rainforest of the Congo, reddish-brown fur '
+                    'with white stripes on legs, no text',
+                    "Close up of an okapi's face showing its long blue tongue, forest background, "
+                    'no text',
+                    'A male okapi with small hair-covered horns on its head, side view, no text',
+                    'An okapi walking on a forest path, dappled sunlight through trees, no text']}]
