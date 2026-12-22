@@ -220,4 +220,21 @@ NEU = [{'category': 'Astronomie',
   'image_prompts': ['A platypus swimming in an Australian river, close up, no text',
                     'Detailed view of a platypus bill with leather-like texture, no text',
                     'A platypus showing its flat tail and brown fur, no text',
-                    'Macro shot of a platypus spur on a hind leg, no text']}]
+                    'Macro shot of a platypus spur on a hind leg, no text']},
+ {'category': 'Natur',
+  'title': 'Das Leben der Kiwis',
+  'hook': 'Kiwis sind flugunfähige Vögel aus Neuseeland.',
+  'body': 'Kiwis gehören zur Gattung Apteryx. Sie sind nachtaktiv und leben in den Wäldern '
+          'Neuseelands. Diese Laufvögel sind zwischen 35 und 65 Zentimeter lang. Ihr braunes '
+          'Gefieder wirkt wie eine Behaarung. Da ihnen der Brustbeinkamm fehlt, können sie nicht '
+          'fliegen. Der lange Schnabel besitzt Nasenöffnungen an der Spitze. So können Kiwis gut '
+          'riechen. Ihre Körpertemperatur liegt bei 38 Grad Celsius. Das ist niedriger als bei den '
+          'meisten anderen Vögeln. Sie nutzen schrille Pfiffe zur Revierverteidigung. Diese Rufe '
+          'tragen bis zu fünf Kilometer weit.',
+  'cta': 'Wusstest du, dass Kiwis auch gut riechen können?',
+  'tags': ['Kiwi', 'Neuseeland', 'Vögel', 'Natur', 'Laufvögel'],
+  'sources': ['Wikipedia · Kiwis'],
+  'image_prompts': ['A kiwi bird walking on a forest floor with moss, no text',
+                    "Close up of a kiwi bird's long curved beak, no text",
+                    'A kiwi bird in a dark forest habitat at night, no text',
+                    'Brown feather-like plumage of a kiwi bird, no text']}]
