@@ -106,16 +106,15 @@ NEU = [{'category': 'Astronomie',
                     'coast, historical reenactment style, no text']},
  {'category': 'Natur',
   'title': 'Die Jagdtechnik des Schützenfisches',
-  'hook': 'Ein Fisch schießt seine Beute mit Wasserstrahlen ab.',
-  'body': 'Der Schützenfisch Toxotes jaculatrix lebt in tropischen Brackwassergebieten. Er nutzt '
-          'einen Wasserstrahl, um Insekten von Uferpflanzen herabzuschießen. Dabei stellt er sich '
-          'steil auf und bildet mit der Zunge ein Rohr. Durch das Zusammendrücken der Kiemendeckel '
-          'wird das Wasser aus dem Maul gepresst. Er passt die Wassermenge an die Größe des Ziels '
-          'an. Diese Technik hilft ihm, Beute auf Distanz zu sichern. Der Fisch wird etwa 20 cm '
-          'lang und kann bis zu zwölf Jahre alt werden.',
-  'cta': 'Hättest du gedacht, dass Fische so präzise schießen können?',
+  'hook': 'Du sitzt als Insekt auf einem Blatt und wirst von unten nass',
+  'body': 'Unter dir wartet ein Schützenfisch. Der muss gar nicht aus dem Wasser springen, um dich '
+          'zu erwischen. Er zielt mit dem Maul und schießt einen Wasserstrahl nach oben. Der '
+          'Treffer kann dich vom Blatt ins Wasser befördern. Das Spannende daran ist, wie genau '
+          'dieser Fisch seinen Schuss steuert. Je nachdem, wie weit das Ziel entfernt ist, '
+          'verändert er die Form des Wasserstrahls.',
+  'cta': 'Hättest du mit einem Angriff von unten gerechnet?',
   'tags': ['Schützenfisch', 'Meeresbiologie', 'Jagdtechnik', 'Tropische Fische', 'Naturwissen'],
-  'sources': ['Wikipedia · Schützenfisch'],
+  'sources': ['Gerullis & Schuster · Current Biology (2014)', 'PMID 25201684'],
   'image_prompts': ['An archerfish shooting a jet of water at an insect on a leaf, underwater '
                     'view, no text',
                     'Close up of an archerfish mouth near the water surface, realistic, no text',
@@ -123,17 +122,15 @@ NEU = [{'category': 'Astronomie',
                     'An insect on a green plant stem above the water surface, no text']},
  {'category': 'Natur',
   'title': 'Das Geheimnis des Narwal-Stoßzahns',
-  'hook': 'Ein Zahn mit Millionen von Nervenenden.',
-  'body': 'Der Narwal gehört zur Familie der Gründelwale. Ein besonderes Merkmal ist der Stoßzahn '
-          'der Männchen. Dieser Eckzahn kann drei Meter lang und zehn Kilogramm schwer werden. Er '
-          'enthält etwa 10 Millionen Nervenenden. Damit erfassen die Tiere vermutlich '
-          'Wassertemperatur, Druck und Salzgehalt. Narwale leben im Arktischen Ozean nahe dem '
-          'Packeis. Sie besitzen eine zehn Zentimeter dicke Speckschicht. Beim Tauchen nutzen sie '
-          'Sauerstoff aus dem Blut und dem Muskelgewebe. Ihr Fleisch ist durch Myoglobin dunkel '
-          'gefärbt. Die Tiere werden etwa vierzig Jahre alt.',
-  'cta': 'Welches Merkmal des Narwals fasziniert dich am meisten?',
+  'hook': 'Das Horn dieses Wals ist eigentlich ein Zahn',
+  'body': 'Wenn du einen Narwal von der Seite siehst, verstehst du sofort, warum er an ein Einhorn '
+          'erinnert. Bei den Männchen wächst ein Zahn zu einem langen, spiralförmigen Stoßzahn '
+          'heran. Wozu der gut ist? Laut der US-Meeresbehörde NOAA können die Männchen an der '
+          'Größe der Stoßzähne abschätzen, wer in der Rangordnung weiter oben steht. Vielleicht '
+          'hilft ihnen der Zahn sogar dabei, Veränderungen im Wasser zu spüren.',
+  'cta': 'Hättest du bei einem Zahn an ein Sinnesorgan gedacht?',
   'tags': ['Narwal', 'Arktis', 'Zahnwale', 'Meeresbiologie', 'Ozean'],
-  'sources': ['Wikipedia · Narwal'],
+  'sources': ['NOAA Fisheries · Narwhal', 'fisheries.noaa.gov/species/narwhal'],
   'image_prompts': ['A narwhal swimming in the Arctic ocean near ice floes, no text',
                     "Close up of a narwhal's spiral tusk underwater, no text",
                     'A narwhal showing its dark back and spotted sides, no text',
