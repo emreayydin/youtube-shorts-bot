@@ -203,4 +203,21 @@ NEU = [{'category': 'Astronomie',
   'image_prompts': ['A small quokka with grey-brown fur in Australian bushland, no text',
                     'A quokka eating green leaves near a shrub, no text',
                     'A group of quokkas in dense undergrowth, no text',
-                    "A close-up of a quokka's face with small rounded ears, no text"]}]
+                    "A close-up of a quokka's face with small rounded ears, no text"]},
+ {'category': 'Natur',
+  'title': 'Das Schnabeltier und seine Besonderheiten',
+  'hook': 'Ein Tier, das wie eine Mischung aus verschiedenen Arten wirkt.',
+  'body': 'Das Schnabeltier stammt aus Australien. Es gehört zu den Kloakentieren und legt Eier. '
+          'Sein Körper ist stromlinienförmig und hat braunes, wasserabweisendes Fell. Die Füße '
+          'besitzen Schwimmhäute. Der Schnabel ähnelt einer Ente und fühlt sich wie Rindsleder an. '
+          'Erwachsene Tiere haben keine Zähne, sondern Hornplatten. Männliche Tiere besitzen '
+          'Giftsporne an den Hinterbeinen. Dieses Gift verursacht schmerzhafte Schwellungen. Die '
+          'Körpertemperatur liegt bei etwa 32 Grad Celsius. Zudem besitzt das Tier zehn '
+          'Geschlechtschromosomen.',
+  'cta': 'Welches Merkmal des Schnabeltiers findest du am kuriosesten?',
+  'tags': ['Schnabeltier', 'Australien', 'Kloakentiere', 'Biologie', 'Säugetiere'],
+  'sources': ['Wikipedia · Schnabeltier'],
+  'image_prompts': ['A platypus swimming in an Australian river, close up, no text',
+                    'Detailed view of a platypus bill with leather-like texture, no text',
+                    'A platypus showing its flat tail and brown fur, no text',
+                    'Macro shot of a platypus spur on a hind leg, no text']}]
