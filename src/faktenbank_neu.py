@@ -305,4 +305,23 @@ NEU = [{'category': 'Astronomie',
                     'text',
                     "Diagram showing the internal anatomy of a beetle's explosion chamber, no text",
                     'A small beetle spraying a mist of gas from its abdomen, no text',
-                    'Macro photography of a blue and red beetle under a stone, no text']}]
+                    'Macro photography of a blue and red beetle under a stone, no text']},
+ {'category': 'Natur',
+  'title': 'Das Bauprojekt des Seidenlaubenvogels',
+  'hook': 'Ein Vogel baut komplexe Lauben für die Partnerwahl.',
+  'body': 'Der Seidenlaubenvogel lebt in Australien. Die Männchen bauen aufwändige Lauben, um '
+          'Weibchen zu beeindrucken. Das Weibchen wählt ihren Partner nach der Qualität der Laube '
+          'und dem Balztanz aus. Männchen, die sehr erfolgreich sind, verpaaren sich mit zwanzig '
+          'bis dreißig Weibchen. Die Männchen beteiligen sich nicht an der Aufzucht der Jungvögel. '
+          'Sie verteidigen auch kein Revier. Die Lauben liegen oft 100 Meter voneinander entfernt. '
+          'Diese Vögel gelten aufgrund ihrer Intelligenz beim Bau der Lauben als sehr intelligent.',
+  'cta': 'Hättest du gedacht, dass Vögel so komplexe Bauten nutzen?',
+  'tags': ['Vögel', 'Australien', 'Seidenlaubenvogel', 'Natur', 'Ornithologie'],
+  'sources': ['Wikipedia · Seidenlaubenvogel'],
+  'image_prompts': ['A male Satin Bowerbird building a complex structure with twigs in an '
+                    'Australian forest, no text',
+                    'Close up of a male Satin Bowerbird with iridescent blue-black plumage, no '
+                    'text',
+                    'A female Satin Bowerbird with grey-green feathers on a branch, no text',
+                    'An intricate bird bower decorated with objects in a shaded forest area, no '
+                    'text']}]
