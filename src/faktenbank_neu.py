@@ -287,4 +287,22 @@ NEU = [{'category': 'Astronomie',
                     'An echidna using its long tubular snout to forage in the soil, no text',
                     'A diagram showing the difference between short-beaked and long-beaked '
                     'echidnas, no text',
-                    'An echidna in its natural Australian habitat, no text']}]
+                    'An echidna in its natural Australian habitat, no text']},
+ {'category': 'Natur',
+  'title': 'Das Abwehrsystem der Bombardierkäfer',
+  'hook': 'Ein Käfer mit chemischer Waffe am Hinterleibsende.',
+  'body': 'Bombardierkäfer gehören zur Familie der Laufkäfer. Sie sind 5 bis 15 Millimeter lang '
+          'und oft blau oder grün gefärbt. Ihr wichtigstes Merkmal ist der Explosionsapparat. Bei '
+          'Gefahr mischen sie Hydrochinon und Wasserstoffperoxid mit den Enzymen Katalase und '
+          'Peroxidase. In einer Explosionskammer entsteht eine heftige Reaktion. Dabei entstehen '
+          'Wärme und hoher Druck. Das Ergebnis ist ein 100 Grad heißes, ätzendes Gasgemisch. Es '
+          'schießt mit einem Knall aus dem Körper. Durch Reflektoren an der Spritzdüse können die '
+          'Käfer das Gas sogar präzise umlenken.',
+  'cta': 'Hattest du diesen Käfer schon einmal im Garten gesehen?',
+  'tags': ['Bombardierkäfer', 'Insekten', 'Biologie', 'Chemie', 'Laufkäfer'],
+  'sources': ['Wikipedia · Bombardierkäfer'],
+  'image_prompts': ['A close-up macro shot of a colorful Bombardier beetle on forest ground, no '
+                    'text',
+                    "Diagram showing the internal anatomy of a beetle's explosion chamber, no text",
+                    'A small beetle spraying a mist of gas from its abdomen, no text',
+                    'Macro photography of a blue and red beetle under a stone, no text']}]
