@@ -324,4 +324,39 @@ NEU = [{'category': 'Astronomie',
                     'text',
                     'A female Satin Bowerbird with grey-green feathers on a branch, no text',
                     'An intricate bird bower decorated with objects in a shaded forest area, no '
-                    'text']}]
+                    'text']},
+ {'category': 'Natur',
+  'title': 'Das Geheimnis der Kragenechse',
+  'hook': 'Ein kleiner Kragen kann eine große Wirkung haben.',
+  'body': 'Die Kragenechse lebt in Australien und Neuguinea. Sie ist ein tagaktiver Baumbewohner, '
+          'der sich von Insekten ernährt. Ihr bekanntestes Merkmal ist die große Halskrause. Diese '
+          'Hautmembran wird durch knorpelige Stäbe gestützt. Durch Muskelkontraktion kann die '
+          'Echse den Kragen aufspannen. Das lässt das Tier größer erscheinen und dient der '
+          'Kommunikation. Auf dem Boden kann sie sich schnell auf den Hinterbeinen fortbewegen. '
+          'Die Körperlänge erreicht bis zu 95 Zentimeter. Der Schwanz macht dabei etwa zwei '
+          'Drittel der Gesamtlänge aus.',
+  'cta': 'Welches Tier aus Australien fasziniert dich am meisten?',
+  'tags': ['Kragenechse', 'Australien', 'Reptilien', 'Agamen', 'Fauna'],
+  'sources': ['Wikipedia · Kragenechse'],
+  'image_prompts': ['A frilled lizard standing on two legs in an Australian bushland, no text',
+                    'Close up of a frilled lizard with its colorful neck membrane fully expanded, '
+                    'no text',
+                    'A frilled lizard resting on a tree branch in a tropical savanna, no text',
+                    'Detailed view of the scales and skin of a Chlamydosaurus kingii, no text']},
+ {'category': 'Natur',
+  'title': 'Der Kakapo: Ein flugunfähiger Papagei',
+  'hook': 'Dieser Vogel aus Neuseeland kann nicht fliegen.',
+  'body': 'Der Kakapo ist ein nachtaktiver Pflanzenfresser aus Neuseeland. Er gehört zur '
+          'Unterfamilie der Eulenpapageien. Sein Gefieder ist moosgrün mit schwarzen Streifen am '
+          'Rücken. Männliche Tiere wiegen drei bis vier Kilogramm und sind bis zu 60 Zentimeter '
+          'groß. Da das verstärkte Brustbein fehlt, nutzt der Vogel seine Flügel nur zum '
+          'Balancieren oder Abbremsen beim Springen. Er ist ein exzellenter Kletterer und Läufer. '
+          'Im Jahr 1994 gab es nur noch 47 Tiere. Ende 2026 wurden nach einer erfolgreichen '
+          'Brutsaison wieder 325 Kakapos gezählt.',
+  'cta': 'Kennst du schon andere flugunfähige Vögel?',
+  'tags': ['Kakapo', 'Neuseeland', 'Papagei', 'Vogelkunde', 'Artenschutz'],
+  'sources': ['Wikipedia · Kakapo'],
+  'image_prompts': ['A moss-green Kakapo parrot sitting on a forest floor, no text',
+                    "Close up of a Kakapo's face with fine feathers like an owl, no text",
+                    'A large Kakapo climbing a tree trunk in a New Zealand forest, no text',
+                    'A Kakapo walking through lush green ferns at night, no text']}]
