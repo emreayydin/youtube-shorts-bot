@@ -359,4 +359,24 @@ NEU = [{'category': 'Astronomie',
   'image_prompts': ['A moss-green Kakapo parrot sitting on a forest floor, no text',
                     "Close up of a Kakapo's face with fine feathers like an owl, no text",
                     'A large Kakapo climbing a tree trunk in a New Zealand forest, no text',
-                    'A Kakapo walking through lush green ferns at night, no text']}]
+                    'A Kakapo walking through lush green ferns at night, no text']},
+ {'category': 'Geschichte',
+  'title': 'Eine Sirup-Welle verwüstete Boston',
+  'hook': 'Im Jahr 1919 rollte eine zähflüssige Welle durch Boston.',
+  'body': 'Am 15. Januar 1919 ereignete sich in Boston eine tödliche Katastrophe. Ein riesiger '
+          'Stahlbehälter barst und setzte etwa 8,7 Millionen Liter Melasse frei. Die zähflüssige '
+          'Masse ergoss sich als riesige Welle durch die Straßen der US-Metropole. Sie war bis zu '
+          'neun Meter hoch und erreichte eine Geschwindigkeit von etwa 56 Kilometern pro Stunde. '
+          'Die Melasse zerstörte Gebäude, riss Eisenbahngleise mit sich und tötete 21 Menschen. '
+          'Zudem wurden rund 150 Personen verletzt. Die Aufräumarbeiten dauerten Wochen an.',
+  'cta': 'Hättest du gedacht, dass Sirup so gefährlich sein kann?',
+  'tags': ['Geschichte', 'Boston', 'Katastrophe', 'USA', 'Fakten'],
+  'sources': ['Encyclopædia Britannica: Great Molasses Flood'],
+  'image_prompts': ['Historical photograph of Boston streets in 1919 covered in dark sticky '
+                    'molasses after a flood, black and white archival style, no text',
+                    'A massive bursting steel storage tank leaking thick dark syrup in an '
+                    'industrial city quarter in 1919, cinematic historical illustration, no text',
+                    'Rescue workers navigating damaged wooden buildings and debris covered in dark '
+                    'molasses in 1919 Boston, historical painting, no text',
+                    'Old vintage newspaper headline visual concept depicting a molasses flood '
+                    'disaster in 1919, classic vintage art style, no text']}]
