@@ -379,4 +379,26 @@ NEU = [{'category': 'Astronomie',
                     'Rescue workers navigating damaged wooden buildings and debris covered in dark '
                     'molasses in 1919 Boston, historical painting, no text',
                     'Old vintage newspaper headline visual concept depicting a molasses flood '
-                    'disaster in 1919, classic vintage art style, no text']}]
+                    'disaster in 1919, classic vintage art style, no text']},
+ {'category': 'Natur',
+  'title': 'Grönlandhaie werden hunderte Jahre alt',
+  'hook': 'Dieses Tier wird erst mit 150 Jahren erwachsen.',
+  'body': 'Der Grönlandhai lebt in den eiskalten Tiefen des Nordatlantiks und ist das langlebigste '
+          'bekannte Wirbeltier der Erde. Forscher untersuchten die Augenlinsen der Tiere mit der '
+          'Radiokarbonmethode. Das Ergebnis war erstaunlich: Einzelne Exemplare erreichen ein '
+          'geschätztes Alter von rund 400 Jahren. Weil sie im kalten Wasser einen extrem langsamen '
+          'Stoffwechsel haben, wachsen sie pro Jahr nur etwa einen Zentimeter. Die Weibchen '
+          'erreichen ihre Geschlechtsreife deshalb erst im Alter von rund 150 Jahren. Einige heute '
+          'lebende Haie schwammen schon vor Jahrhunderten durch die Arktis.',
+  'cta': 'Würdest du gerne mehrere Jahrhunderte lang leben?',
+  'tags': ['Grönlandhai', 'Tiere', 'Biologie', 'Ozean', 'Rekord'],
+  'sources': ['Science: Eye lens radiocarbon reveals longevity of the Greenland shark (Somniosus '
+              'microcephalus)'],
+  'image_prompts': ['A massive Greenland shark gliding slowly through dark, freezing Arctic waters '
+                    'with icebergs visible above, cinematic underwater photography, no text',
+                    "Macro close-up of a Greenland shark's milky, ancient eye in deep ocean "
+                    'lighting, realistic marine biology detail, no text',
+                    'Historical sailing ship navigating icy northern seas next to the faint '
+                    'silhouette of a huge shark below the surface, no text',
+                    'Underwater shot of a solitary Greenland shark swimming near the rocky '
+                    'seafloor in twilight ocean depths, photorealistic, no text']}]
