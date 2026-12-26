@@ -401,4 +401,24 @@ NEU = [{'category': 'Astronomie',
                     'Historical sailing ship navigating icy northern seas next to the faint '
                     'silhouette of a huge shark below the surface, no text',
                     'Underwater shot of a solitary Greenland shark swimming near the rocky '
-                    'seafloor in twilight ocean depths, photorealistic, no text']}]
+                    'seafloor in twilight ocean depths, photorealistic, no text']},
+ {'category': 'Natur',
+  'title': 'Ein See fasst 20 Prozent unseres Süßwassers',
+  'hook': 'Dieser See bricht gleich mehrere Naturrekorde.',
+  'body': 'Mitten in Sibirien liegt der Baikalsee. Er bricht gleich mehrere Rekorde der Natur. Mit '
+          'einer maximalen Tiefe von 1642 Metern ist er der tiefste See unseres Planeten. Außerdem '
+          'gilt er mit einem Alter von über 25 Millionen Jahren als der älteste Süßwassersee der '
+          'Erde. In seinem Becken lagern mehr als 23.000 Kubikkilometer Wasser. Das ist rund ein '
+          'Fünftel aller flüssigen Süßwasserreserven der Welt. Seit 1996 gehört der See zum '
+          'UNESCO-Welterbe.',
+  'cta': 'Hast du schon mal von diesem riesigen See gehört?',
+  'tags': ['Baikalsee', 'Natur', 'Geografie', 'Süßwasser', 'Rekorde'],
+  'sources': ['UNESCO: Lake Baikal', 'Encyclopaedia Britannica: Lake Baikal'],
+  'image_prompts': ['Breathtaking panoramic shot of the deep blue Lake Baikal surrounded by rugged '
+                    'Siberian mountains under clear skies, cinematic lighting, no text',
+                    'Crystal clear turquoise ice on the frozen surface of Lake Baikal with cracks '
+                    'visible deep into the water, dramatic sunlight, no text',
+                    'Aerial drone view of the immense shoreline and deep pristine waters of Lake '
+                    'Baikal, cinematic photography, no text',
+                    'Stunning view of the Olkhon Island cliffs rising above the clear waters of '
+                    'Lake Baikal at sunset, no text']}]
