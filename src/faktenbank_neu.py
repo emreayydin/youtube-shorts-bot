@@ -421,4 +421,26 @@ NEU = [{'category': 'Astronomie',
                     'Aerial drone view of the immense shoreline and deep pristine waters of Lake '
                     'Baikal, cinematic photography, no text',
                     'Stunning view of the Olkhon Island cliffs rising above the clear waters of '
-                    'Lake Baikal at sunset, no text']}]
+                    'Lake Baikal at sunset, no text']},
+ {'category': 'Psychologie',
+  'title': 'Erwartungen anderer verändern deine Leistung',
+  'hook': 'Können fremde Erwartungen deine Intelligenz steigern?',
+  'body': 'Im Jahr 1965 führten die Psychologen Robert Rosenthal und Lenore Jacobson ein berühmtes '
+          'Experiment an einer Grundschule durch. Sie gaben Lehrern vor, dass bestimmte zufällig '
+          'ausgewählte Kinder vor einem großen Intelligenzsprung stünden. Diese Kinder wurden in '
+          'Wahrheit rein zufällig bestimmt. Nach einem Jahr machten genau diese Schüler '
+          'tatsächlich deutlich größere Fortschritte im IQ-Test als ihre Mitschüler. Allein die '
+          'hohe Erwartungshaltung der Lehrkräfte veränderte unbewusst ihr Verhalten und förderte '
+          'die Kinder messbar. Das Phänomen heißt Rosenthal-Effekt.',
+  'cta': 'Wurdest du schon einmal durch hohe Erwartungen motiviert?',
+  'tags': ['Psychologie', 'RosenthalEffekt', 'Lernen', 'Erfolg', 'Experiment'],
+  'sources': ['American Psychological Association: Pygmalion Effect',
+              'Encyclopaedia Britannica: Rosenthal effect'],
+  'image_prompts': ['A teacher in a 1960s classroom looking encouragingly at a young elementary '
+                    'student raising their hand, realistic photograph, no text',
+                    'A close up of an IQ test paper on a wooden desk with a vintage pencil, moody '
+                    'classroom lighting, no text',
+                    'An elementary school student writing thoughtfully in a notebook while a '
+                    'teacher guides them in background, realistic style, no text',
+                    'Abstract visualization of positive expectations forming glowing neural '
+                    'pathways in a human brain, cinematic style, no text']}]
