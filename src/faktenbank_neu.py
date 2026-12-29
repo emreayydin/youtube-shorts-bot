@@ -443,4 +443,24 @@ NEU = [{'category': 'Astronomie',
                     'An elementary school student writing thoughtfully in a notebook while a '
                     'teacher guides them in background, realistic style, no text',
                     'Abstract visualization of positive expectations forming glowing neural '
-                    'pathways in a human brain, cinematic style, no text']}]
+                    'pathways in a human brain, cinematic style, no text']},
+ {'category': 'Natur',
+  'title': 'Dieser Wald ist eigentlich nur ein einziger Baum',
+  'hook': 'Dieser riesige Wald in den USA ist ein einziges Lebewesen.',
+  'body': 'Im US-Bundesstaat Utah steht ein Wald, der auf den ersten Blick aus zehntausenden '
+          'Bäumen besteht. In Wahrheit handelt es sich um einen einzigen Organismus namens Pando. '
+          'Diese Kolonie der Amerikanischen Zitterpappel erstreckt sich über mehr als 43 Hektar. '
+          'Die geschätzt 47.000 Stämme teilen sich alle dasselbe gewaltige Wurzelsystem und '
+          'besitzen identische Gene. Mit einem geschätzten Gewicht von rund 6.000 Tonnen gilt '
+          'Pando als eines der schwersten und größten Lebewesen unseres Planeten.',
+  'cta': 'Hast du schon einmal von Pando gehört?',
+  'tags': ['Pando', 'Baum', 'Wald', 'Naturwunder', 'Botanik'],
+  'sources': ['Encyclopaedia Britannica: Pando', 'USDA Forest Service: Pando'],
+  'image_prompts': ['Vast forest of golden quaking aspen trees under a bright blue autumn sky, '
+                    'wide-angle landscape shot, no text',
+                    'Close-up of interconnected tree roots spreading through the soil, '
+                    'photorealistic natural lighting, no text',
+                    'Aerial view looking down at a massive golden autumn forest in Utah mountains, '
+                    'cinematic drone photography, no text',
+                    'Dense grove of white quaking aspen trunks with golden leaves glowing in '
+                    'sunlight, atmospheric nature shot, no text']}]
