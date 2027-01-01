@@ -1286,5 +1286,12 @@
     "kind": "short",
     "category": "Finance",
     "title": "$1,000 in Delta stock vs Flights: 2017–2026"
+  },
+  {
+    "date": "2027-01-01 19:14",
+    "ts_utc": "2027-01-01T19:14:28.310522+00:00",
+    "kind": "short",
+    "category": "Finance",
+    "title": "$599 in Meta stock vs VR headset: 2017–2026"
   }
 ]
