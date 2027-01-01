@@ -1279,5 +1279,12 @@
     "kind": "short",
     "category": "Finance",
     "title": "$1,000 in Visa stock vs Card spending: 2017–2026"
+  },
+  {
+    "date": "2027-01-01 11:18",
+    "ts_utc": "2027-01-01T11:18:23.769061+00:00",
+    "kind": "short",
+    "category": "Finance",
+    "title": "$1,000 in Delta stock vs Flights: 2017–2026"
   }
 ]
